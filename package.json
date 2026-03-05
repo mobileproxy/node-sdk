@@ -1,0 +1,46 @@
+{
+  "name": "@mobileproxy/sdk",
+  "version": "1.0.0",
+  "description": "Official Node.js SDK for MobileProxy.Space API — private mobile proxies on real GSM devices",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "exports": {
+    ".": {
+      "require": "./src/index.js",
+      "import": "./src/index.mjs",
+      "types": "./src/index.d.ts"
+    }
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/client.test.js",
+    "lint": "node --check src/*.js src/*.mjs"
+  },
+  "keywords": [
+    "proxy",
+    "mobile-proxy",
+    "mobileproxy",
+    "socks5",
+    "http-proxy",
+    "scraping",
+    "api-client",
+    "ip-rotation"
+  ],
+  "author": "MobileProxy.Space <support@mobirox.co.uk> (https://mobileproxy.space)",
+  "license": "MIT",
+  "homepage": "https://mobileproxy.space",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mobileproxy/node-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mobileproxy/node-sdk/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
